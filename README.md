@@ -4,7 +4,7 @@
 
 **Desenvolvedor Back-end Python · Django · Django REST Framework · APIs REST**
 
-[LinkedIn](https://www.linkedin.com/in/riedson-gabriel-pereira-brasil-monteiro-081a9637a/) · [Email](mailto:SEU_EMAIL@AQUI) · [GitHub](https://github.com/rgabzz)
+[LinkedIn](https://www.linkedin.com/in/riedson-gabriel-pereira-brasil-monteiro-081a9637a/) · [Email](mailto:gabmont982@gmail.com) · [GitHub](https://github.com/rgabzz)
 
 </div>
 
@@ -23,10 +23,8 @@ Sou técnico em Informática pelo IFRN e desenvolvedor back-end focado em **Pyth
 
 | Projeto | O que resolve | Stack |
 |---|---|---|
-| [**Fluxo**](https://github.com/rgabzz/Fluxo) | API de transporte escolar/acadêmico: rotas, paradas, jornada do motorista com GPS, notificações, perfis de acesso e 61 testes automatizados | Django, DRF, JWT, PostgreSQL, Render |
 | [**HelpPets**](https://github.com/rgabzz/HelpPets-BackEnd) | Back-end de plataforma de adoção e denúncias de animais | Django, DRF, JWT, MySQL |
 | [**Estação Meteorológica IFRN**](https://github.com/rgabzz/Estacao-Metereologica-IFRN) | Plataforma e API REST para dados meteorológicos do IFRN Campus Apodi | Flask, MySQL, JWT, JavaScript |
-| [**Blog Argentina**](https://github.com/rgabzz/Blog-Argentina) | Portal Django com escalação em tempo real via API-Football e fallback offline | Django, API REST, JavaScript |
 | [**Reconhecimento Facial**](https://github.com/rgabzz/Reconhecimento_Facial) | Controle de acesso com reconhecimento facial e registro de logs | Python, OpenCV, DeepFace, Tkinter |
 
 ## Tecnologias
@@ -42,4 +40,4 @@ Sou técnico em Informática pelo IFRN e desenvolvedor back-end focado em **Pyth
 ## Contato
 
 - LinkedIn: [riedson-gabriel-pereira-brasil-monteiro](https://www.linkedin.com/in/riedson-gabriel-pereira-brasil-monteiro-081a9637a/)
-- E-mail: SEU_EMAIL@AQUI
+- E-mail: gabmont982@gmail.com
