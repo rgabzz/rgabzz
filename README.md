@@ -25,7 +25,6 @@ Sou técnico em Informática pelo IFRN e desenvolvedor back-end focado em **Pyth
 |---|---|---|
 | [**HelpPets**](https://github.com/rgabzz/HelpPets-BackEnd) | Back-end de plataforma de adoção e denúncias de animais | Django, DRF, JWT, MySQL |
 | [**Estação Meteorológica IFRN**](https://github.com/rgabzz/Estacao-Metereologica-IFRN) | Plataforma e API REST para dados meteorológicos do IFRN Campus Apodi | Flask, MySQL, JWT, JavaScript |
-| [**Reconhecimento Facial**](https://github.com/rgabzz/Reconhecimento_Facial) | Controle de acesso com reconhecimento facial e registro de logs | Python, OpenCV, DeepFace, Tkinter |
 
 ## Tecnologias
 
@@ -35,7 +34,6 @@ Sou técnico em Informática pelo IFRN e desenvolvedor back-end focado em **Pyth
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## Contato
 
